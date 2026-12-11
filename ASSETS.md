@@ -24,7 +24,7 @@
 | `transport/hk-star-ferry-cutout.webp` | 香港天星小轮抠图 | 1915×1332 | 180 KB | `Subject 2.png` |
 | `transport/hk-yau-ma-tei-station.webp` | 香港油麻地站马赛克站名墙 | 2000×2000 | 356 KB | `IMG_8246.HEIC` |
 | `transport/puning-railway-station-sign-cutout.webp` | 普宁站站牌抠图 | 2000×1500 | 108 KB | `IMG_7958 Background Removed.png` |
-| `transport/sz-shennan-boulevard-sign-cutout.webp` | 深圳深南大道路牌抠图 | 1320×886 | 55 KB | `View recent photos 2.png` |
+| `transport/sz-shennan-boulevard-sign.webp` | 深圳深南大道路牌（东/西） | 863×256 | 51 KB | `Screenshot 2026-12-11 at 21.53.02.png` |
 
 ## 广式饮食
 
