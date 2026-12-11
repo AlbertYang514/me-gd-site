@@ -1,0 +1,245 @@
+@font-face {
+  font-family: "Ngaan";
+  src: url("/fonts/ngaan-subset.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --blue: #0b2fd0;
+  --cream: #f3e9d1;
+  --red: #e60012;
+  --ink: #080b1a;
+  --stage-height: 100svh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--blue);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: var(--blue);
+  color: var(--cream);
+  font-family: "Ngaan", "Songti TC", "Noto Serif HK", serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--red);
+  color: var(--cream);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.scroll-track {
+  position: relative;
+  height: 560vh;
+  height: 560svh;
+}
+
+.stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: var(--stage-height);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--blue);
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--blue);
+}
+
+.layer {
+  position: absolute;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  will-change: transform, opacity;
+}
+
+/* 首屏唯一可见的元素：红凳 */
+.stool {
+  left: 50%;
+  top: 56%;
+  z-index: 3;
+  width: min(52vw, 660px);
+  translate: -50% -50%;
+  opacity: 1;
+  visibility: visible;
+  transform-origin: 50% 54%;
+  filter: saturate(1.12) contrast(1.04);
+}
+
+.type {
+  z-index: 2;
+  color: var(--cream);
+  font-family: "Ngaan", "Songti TC", serif;
+  font-weight: 400;
+  line-height: 0.7;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.014em currentColor;
+  paint-order: stroke fill;
+}
+
+.type--zo {
+  left: 0vw;
+  bottom: -4svh;
+  z-index: 2;
+  font-size: clamp(14rem, 44vw, 44rem);
+  transform-origin: 0% 100%;
+}
+
+.type--di {
+  right: 0vw;
+  top: -2svh;
+  z-index: 4;
+  font-size: clamp(13rem, 42vw, 42rem);
+  transform-origin: 100% 0%;
+}
+
+.type--zo-echo {
+  left: 36vw;
+  top: 3svh;
+  z-index: 6;
+  color: var(--red);
+  font-size: clamp(8rem, 27vw, 26rem);
+  transform-origin: 0% 0%;
+}
+
+.type--di-echo {
+  left: 25vw;
+  bottom: -9svh;
+  z-index: 6;
+  color: var(--cream);
+  font-size: clamp(8rem, 30vw, 28rem);
+  transform-origin: 50% 100%;
+}
+
+.neon {
+  left: 50%;
+  top: 42%;
+  z-index: 7;
+  width: min(34vw, 430px);
+  translate: -50% -50%;
+}
+
+.ferry {
+  left: 50%;
+  top: 50%;
+  z-index: 5;
+  width: min(46vw, 640px);
+  translate: -50% -50%;
+}
+
+.flower {
+  left: 50%;
+  top: 50%;
+  z-index: 8;
+  width: min(32vw, 450px);
+  translate: -50% -50%;
+}
+
+.pigeons {
+  left: 50%;
+  top: 50%;
+  z-index: 5;
+  width: min(18vw, 250px);
+  translate: -50% -50%;
+}
+
+@media (max-width: 720px) {
+  .scroll-track {
+    height: 520vh;
+    height: 520svh;
+  }
+
+  .stool {
+    left: 56%;
+    top: 59%;
+    width: 78vw;
+    filter: saturate(1.16) contrast(1.05);
+  }
+
+  .type--zo {
+    left: -4vw;
+    bottom: -3svh;
+    font-size: clamp(9rem, 66vw, 18rem);
+  }
+
+  .type--di {
+    right: -4vw;
+    top: -1svh;
+    font-size: clamp(9rem, 62vw, 17rem);
+  }
+
+  .type--zo-echo {
+    left: 30vw;
+    top: 9svh;
+    font-size: clamp(7rem, 38vw, 13rem);
+  }
+
+  .type--di-echo {
+    left: 17vw;
+    bottom: -7svh;
+    font-size: clamp(7rem, 42vw, 14rem);
+  }
+
+  .neon {
+    top: 43%;
+    width: 58vw;
+  }
+
+  .ferry {
+    width: 84vw;
+  }
+
+  .flower {
+    width: 60vw;
+  }
+
+  .pigeons {
+    width: 31vw;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-track {
+    height: 100vh;
+    height: 100svh;
+  }
+
+  .type,
+  .neon,
+  .ferry,
+  .flower,
+  .pigeons {
+    will-change: auto;
+  }
+}

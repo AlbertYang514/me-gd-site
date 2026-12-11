@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b2fd0" />
+    <meta
+      name="description"
+      content="me.gd.cn — 一件以滚动为时间轴的南方市井动态拼贴作品。"
+    />
+    <title>坐低</title>
+    <link
+      rel="preload"
+      href="/fonts/ngaan-subset.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/images/culture/red-plastic-stool-cutout.webp"
+      as="image"
+      fetchpriority="high"
+    />
+  </head>
+  <body>
+    <h1 class="sr-only">坐低</h1>
+    <div class="scroll-track" id="scroll-track">
+      <main class="stage" id="stage" aria-label="坐低">
+        <div class="bg" aria-hidden="true"></div>
+
+        <!-- 第一帧：只有蓝底与红凳。其余图层由滚动唤醒。 -->
+        <img
+          class="layer stool"
+          data-layer="stool"
+          src="/assets/images/culture/red-plastic-stool-cutout.webp"
+          alt=""
+          draggable="false"
+          fetchpriority="high"
+          decoding="async"
+        />
+
+        <div class="layer type type--zo" data-layer="zo" aria-hidden="true">坐</div>
+        <div class="layer type type--di" data-layer="di" aria-hidden="true">低</div>
+
+        <div class="layer type type--zo-echo" data-layer="zoEcho" aria-hidden="true">坐</div>
+        <div class="layer type type--di-echo" data-layer="diEcho" aria-hidden="true">低</div>
+
+        <img
+          class="layer neon"
+          data-layer="neon"
+          src="/assets/images/culture/neon-pawnshop-sign-cutout.webp"
+          alt=""
+          draggable="false"
+        />
+        <img
+          class="layer ferry"
+          data-layer="ferry"
+          src="/assets/print/star-ferry-duotone.webp"
+          alt=""
+          draggable="false"
+        />
+        <img
+          class="layer flower"
+          data-layer="flower"
+          src="/assets/print/red-flower-branch-silhouette.webp"
+          alt=""
+          draggable="false"
+        />
+        <img
+          class="layer pigeons"
+          data-layer="pigeons"
+          src="/assets/print/roast-pigeons-silhouette.webp"
+          alt=""
+          draggable="false"
+        />
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

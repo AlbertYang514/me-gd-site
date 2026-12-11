@@ -1,16 +1,39 @@
-# me-gd-site
+# me.gd.cn
 
-粤港澳大湾区主题个人网站。
+一件以滚动为时间轴的南方市井动态拼贴作品。网页本身就是作品。
 
-## 素材
+当前进度：开场原型。打开时只有钴蓝背景与红色广东省凳；第一次滚动开始后，省凳做大幅二维旋转、位移与缩放，随后「坐」「低」从不同方向进入，并逐步叠入印刷化素材。终场尚未实现。
 
-优化后的 WebP 图片位于 `public/assets/images/`，按主题分为：
+## 开发
 
-- `city/` 城市与地标
-- `transport/` 交通与标识
-- `food/` 广式饮食
-- `culture/` 文化与物件
+```bash
+npm install
+npm run dev
+```
 
-完整的文件说明、尺寸和原始文件名见 [ASSETS.md](./ASSETS.md)。
+构建与预览：
 
-带 `-cutout` 后缀的图片为透明背景抠图，适合直接叠加使用。
+```bash
+npm run build
+npm run preview
+```
+
+## 结构
+
+- `index.html` — 固定视口舞台与图层
+- `src/main.js` — 滚动进度 → 关键帧插值，所有运动严格由 `p` 决定
+- `src/style.css` — 排版、响应式构图与字体
+- `public/assets/images/` — 原始 WebP 素材
+- `public/assets/print/` — 双色、色阶分离、剪影等印刷化衍生素材
+- `public/fonts/` — I.顏體子集与授权说明
+- `scripts/make-print-assets.mjs` — 重新生成印刷化素材（`npm run print`）
+
+完整素材清单见 [ASSETS.md](./ASSETS.md)。
+
+## 交互约束
+
+- 不播放自动入场动画
+- 不劫持原生滚动，不做强制吸附
+- 停止滚动即停止，反向滚动沿原轨迹倒放
+- 桌面与移动端分别排版
+- 支持 `prefers-reduced-motion` 的静态版本

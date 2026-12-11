@@ -51,6 +51,17 @@
 | `culture/red-flower-branch-cutout.webp` | 红色花枝抠图 | 1320×1454 | 192 KB | `View recent photos 3 Background Removed 4.png` |
 | `culture/red-plastic-stool-cutout.webp` | 红色塑料方凳抠图 | 1364×2000 | 174 KB | `Subject.png` |
 
+## 印刷化衍生
+
+由 `scripts/make-print-assets.mjs` 生成，用于拼贴中的双色／色阶分离／剪影图层。
+
+| 文件 | 内容 | 处理方式 |
+|---|---|---|
+| `print/star-ferry-duotone.webp` | 天星小轮 | 钴蓝／米白双色，四级色阶 |
+| `print/shrimp-dumplings-duotone.webp` | 虾饺 | 深红／米白双色，五级色阶 |
+| `print/red-flower-branch-silhouette.webp` | 红色花枝 | 正红剪影 |
+| `print/roast-pigeons-silhouette.webp` | 烧乳鸽 | 钴蓝剪影 |
+
 ## 使用约定
 
 - 目录按主题划分：`public/assets/images/{city,transport,food,culture}`。

@@ -1,0 +1,24 @@
+{
+  "name": "me-gd-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "me.gd.cn — 一件以滚动为时间轴的南方市井动态拼贴作品。",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "print": "node scripts/make-print-assets.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlbertYang514/me-gd-site.git"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "vite": "^8.4.2"
+  }
+}
