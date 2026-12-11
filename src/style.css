@@ -93,7 +93,7 @@ body {
   opacity: 1;
   visibility: visible;
   transform-origin: 50% 54%;
-  filter: saturate(1.12) contrast(1.04);
+  filter: saturate(1.05) contrast(1.02);
 }
 
 .type {
@@ -109,36 +109,36 @@ body {
 }
 
 .type--zo {
-  left: 0vw;
-  bottom: -4svh;
+  left: 4vw;
+  bottom: 5svh;
   z-index: 2;
-  font-size: clamp(14rem, 44vw, 44rem);
+  font-size: clamp(12rem, 38vw, 36rem);
   transform-origin: 0% 100%;
 }
 
 .type--di {
-  right: 0vw;
-  top: -2svh;
+  right: 4vw;
+  top: 5svh;
   z-index: 4;
-  font-size: clamp(13rem, 42vw, 42rem);
+  font-size: clamp(12rem, 36vw, 34rem);
   transform-origin: 100% 0%;
 }
 
 .type--zo-echo {
-  left: 36vw;
-  top: 3svh;
+  left: 34vw;
+  top: 6svh;
   z-index: 6;
   color: var(--red);
-  font-size: clamp(8rem, 27vw, 26rem);
+  font-size: clamp(7rem, 22vw, 20rem);
   transform-origin: 0% 0%;
 }
 
 .type--di-echo {
-  left: 25vw;
-  bottom: -9svh;
+  left: 24vw;
+  bottom: 0svh;
   z-index: 6;
   color: var(--cream);
-  font-size: clamp(8rem, 30vw, 28rem);
+  font-size: clamp(7rem, 24vw, 22rem);
   transform-origin: 50% 100%;
 }
 
@@ -146,32 +146,18 @@ body {
   left: 50%;
   top: 42%;
   z-index: 7;
-  width: min(34vw, 430px);
+  width: min(26vw, 340px);
   translate: -50% -50%;
+  filter: saturate(0.86) contrast(1.03) brightness(1.04);
 }
 
 .ferry {
   left: 50%;
   top: 50%;
   z-index: 5;
-  width: min(46vw, 640px);
+  width: min(40vw, 540px);
   translate: -50% -50%;
-}
-
-.flower {
-  left: 50%;
-  top: 50%;
-  z-index: 8;
-  width: min(32vw, 450px);
-  translate: -50% -50%;
-}
-
-.pigeons {
-  left: 50%;
-  top: 50%;
-  z-index: 5;
-  width: min(18vw, 250px);
-  translate: -50% -50%;
+  filter: saturate(0.55) contrast(1.08) brightness(1.05);
 }
 
 @media (max-width: 720px) {
@@ -183,49 +169,41 @@ body {
   .stool {
     left: 56%;
     top: 59%;
-    width: 78vw;
-    filter: saturate(1.16) contrast(1.05);
+    width: 76vw;
+    filter: saturate(1.08) contrast(1.02);
   }
 
   .type--zo {
-    left: -4vw;
-    bottom: -3svh;
-    font-size: clamp(9rem, 66vw, 18rem);
+    left: 3vw;
+    bottom: 5svh;
+    font-size: clamp(8rem, 56vw, 15rem);
   }
 
   .type--di {
-    right: -4vw;
-    top: -1svh;
-    font-size: clamp(9rem, 62vw, 17rem);
+    right: 3vw;
+    top: 5svh;
+    font-size: clamp(8rem, 54vw, 14rem);
   }
 
   .type--zo-echo {
-    left: 30vw;
-    top: 9svh;
-    font-size: clamp(7rem, 38vw, 13rem);
+    left: 26vw;
+    top: 12svh;
+    font-size: clamp(6rem, 26vw, 10rem);
   }
 
   .type--di-echo {
-    left: 17vw;
-    bottom: -7svh;
-    font-size: clamp(7rem, 42vw, 14rem);
+    left: 16vw;
+    bottom: 2svh;
+    font-size: clamp(6rem, 28vw, 11rem);
   }
 
   .neon {
     top: 43%;
-    width: 58vw;
+    width: 44vw;
   }
 
   .ferry {
-    width: 84vw;
-  }
-
-  .flower {
-    width: 60vw;
-  }
-
-  .pigeons {
-    width: 31vw;
+    width: 64vw;
   }
 }
 
@@ -237,9 +215,7 @@ body {
 
   .type,
   .neon,
-  .ferry,
-  .flower,
-  .pigeons {
+  .ferry {
     will-change: auto;
   }
 }
