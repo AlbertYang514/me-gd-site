@@ -31,12 +31,11 @@ const scenes = {
     { p: 0.06, x: 2, y: 4, r: -4, s: 1.03, o: 1, ease: easeInOutCubic },
     { p: 0.16, x: 8, y: 2, r: -12, s: 1.18, o: 1, ease: easeInOutCubic },
     { p: 0.24, x: 10, y: 2, r: -16, s: 1.3, o: 1, ease: easeInOutCubic },
-    // 稳定段落：滚动继续，构图不动，留出阅读「坐低」的时间。
-    { p: 0.38, x: 10, y: 2, r: -16, s: 1.3, o: 1, ease: linear },
-    { p: 0.5, x: 16, y: 6, r: 26, s: 1.65, o: 1, ease: easeInOutCubic },
-    { p: 0.64, x: 24, y: 10, r: 54, s: 1.95, o: 1, ease: easeInOutCubic },
-    { p: 0.8, x: 30, y: 12, r: 86, s: 2.25, o: 1, ease: easeInOutCubic },
-    { p: 1, x: 36, y: 16, r: 116, s: 2.55, o: 1, ease: easeInOutQuart },
+    // 长稳定段：滚动继续，构图完全不动，留出阅读「坐低」的时间。
+    { p: 0.56, x: 10, y: 2, r: -16, s: 1.3, o: 1, ease: linear },
+    { p: 0.7, x: 16, y: 6, r: 34, s: 1.55, o: 1, ease: easeInOutCubic },
+    { p: 0.84, x: 26, y: 10, r: 66, s: 1.9, o: 1, ease: easeInOutCubic },
+    { p: 1, x: 36, y: 14, r: 100, s: 2.35, o: 1, ease: easeInOutQuart },
   ],
 
   zo: [
@@ -45,11 +44,10 @@ const scenes = {
     { p: 0.12, x: -42, y: 14, r: -12, s: 1.2, o: 1, ease: easeOutExpo },
     { p: 0.2, x: 0, y: 0, r: -2, s: 1.02, o: 1, ease: easeOutExpo },
     { p: 0.24, x: 0, y: 0, r: 0, s: 1, o: 1, ease: linear },
-    { p: 0.38, x: 0, y: 0, r: 0, s: 1, o: 1, ease: linear },
-    { p: 0.5, x: -8, y: -4, r: 8, s: 1.08, o: 1, ease: easeInOutCubic },
-    { p: 0.64, x: -28, y: -12, r: 22, s: 1.3, o: 1, ease: easeInOutCubic },
-    { p: 0.8, x: -52, y: -20, r: 38, s: 1.55, o: 1, ease: easeInOutCubic },
-    { p: 1, x: -76, y: -28, r: 58, s: 1.85, o: 1, ease: easeInOutQuart },
+    { p: 0.56, x: 0, y: 0, r: 0, s: 1, o: 1, ease: linear },
+    { p: 0.7, x: -8, y: -4, r: 8, s: 1.06, o: 1, ease: easeInOutCubic },
+    { p: 0.84, x: -24, y: -12, r: 20, s: 1.25, o: 1, ease: easeInOutCubic },
+    { p: 1, x: -48, y: -22, r: 40, s: 1.5, o: 1, ease: easeInOutQuart },
   ],
 
   di: [
@@ -57,45 +55,43 @@ const scenes = {
     { p: 0.14, x: 132, y: -34, r: 24, s: 1.3, o: 0 },
     { p: 0.22, x: 40, y: -11, r: 10, s: 1.15, o: 1, ease: easeOutExpo },
     { p: 0.26, x: 0, y: 0, r: 0, s: 1, o: 1, ease: easeOutExpo },
-    { p: 0.38, x: 0, y: 0, r: 0, s: 1, o: 1, ease: linear },
-    { p: 0.5, x: 6, y: 4, r: -8, s: 1.08, o: 1, ease: easeInOutCubic },
-    { p: 0.64, x: 20, y: 12, r: -20, s: 1.28, o: 1, ease: easeInOutCubic },
-    { p: 0.8, x: 36, y: 22, r: -34, s: 1.5, o: 1, ease: easeInOutCubic },
-    { p: 1, x: 54, y: 32, r: -48, s: 1.75, o: 1, ease: easeInOutQuart },
+    { p: 0.56, x: 0, y: 0, r: 0, s: 1, o: 1, ease: linear },
+    { p: 0.7, x: 8, y: 6, r: -10, s: 1.08, o: 1, ease: easeInOutCubic },
+    { p: 0.84, x: 22, y: 14, r: -24, s: 1.28, o: 1, ease: easeInOutCubic },
+    { p: 1, x: 40, y: 24, r: -38, s: 1.5, o: 1, ease: easeInOutQuart },
   ],
 
   zoEcho: [
     { p: 0, x: 100, y: -10, r: 12, s: 0.6, o: 0 },
-    { p: 0.5, x: 100, y: -10, r: 12, s: 0.6, o: 0 },
-    { p: 0.58, x: 10, y: 0, r: -8, s: 0.95, o: 1, ease: easeOutExpo },
-    { p: 0.72, x: -6, y: 8, r: 6, s: 1.1, o: 1, ease: easeInOutCubic },
-    { p: 1, x: -18, y: 16, r: 16, s: 1.35, o: 1, ease: easeInOutQuart },
+    { p: 0.6, x: 100, y: -10, r: 12, s: 0.6, o: 0 },
+    { p: 0.68, x: 10, y: 0, r: -8, s: 0.95, o: 1, ease: easeOutExpo },
+    { p: 0.82, x: -4, y: 8, r: 6, s: 1.1, o: 1, ease: easeInOutCubic },
+    { p: 1, x: -16, y: 16, r: 14, s: 1.3, o: 1, ease: easeInOutQuart },
   ],
 
   diEcho: [
     { p: 0, x: -100, y: 20, r: -12, s: 0.6, o: 0 },
-    { p: 0.64, x: -100, y: 20, r: -12, s: 0.6, o: 0 },
-    { p: 0.72, x: 0, y: 0, r: 6, s: 0.92, o: 1, ease: easeOutExpo },
-    { p: 0.86, x: 8, y: -6, r: -6, s: 1.05, o: 1, ease: easeInOutCubic },
-    { p: 1, x: 18, y: -16, r: 14, s: 1.2, o: 1, ease: easeInOutQuart },
+    { p: 0.74, x: -100, y: 20, r: -12, s: 0.6, o: 0 },
+    { p: 0.8, x: 0, y: 2, r: 6, s: 0.92, o: 1, ease: easeOutExpo },
+    { p: 0.9, x: 8, y: -4, r: -4, s: 1.02, o: 1, ease: easeInOutCubic },
+    { p: 1, x: 18, y: -12, r: 12, s: 1.15, o: 1, ease: easeInOutQuart },
   ],
 
   neon: [
     { p: 0, x: 30, y: -20, r: 8, s: 0.55, o: 0 },
-    { p: 0.46, x: 30, y: -20, r: 8, s: 0.55, o: 0 },
-    { p: 0.56, x: 4, y: -6, r: -4, s: 0.8, o: 1, ease: easeOutExpo },
-    { p: 0.72, x: -4, y: -8, r: -8, s: 0.95, o: 1, ease: easeInOutCubic },
-    { p: 1, x: -12, y: -12, r: -14, s: 1.12, o: 1, ease: easeInOutQuart },
+    { p: 0.6, x: 30, y: -20, r: 8, s: 0.55, o: 0 },
+    { p: 0.68, x: 4, y: -6, r: -4, s: 0.8, o: 1, ease: easeOutExpo },
+    { p: 0.82, x: -4, y: -8, r: -8, s: 0.95, o: 1, ease: easeInOutCubic },
+    { p: 1, x: -12, y: -12, r: -14, s: 1.1, o: 1, ease: easeInOutQuart },
   ],
 
   ferry: [
     { p: 0, x: -30, y: 30, r: -8, s: 0.7, o: 0 },
-    { p: 0.6, x: -30, y: 30, r: -8, s: 0.7, o: 0 },
-    { p: 0.7, x: -8, y: 12, r: 4, s: 0.92, o: 1, ease: easeOutExpo },
-    { p: 0.85, x: 10, y: -2, r: 10, s: 1.08, o: 1, ease: easeInOutCubic },
-    { p: 1, x: 26, y: -14, r: 18, s: 1.25, o: 1, ease: easeInOutQuart },
+    { p: 0.72, x: -30, y: 30, r: -8, s: 0.7, o: 0 },
+    { p: 0.8, x: -8, y: 12, r: 4, s: 0.92, o: 1, ease: easeOutExpo },
+    { p: 0.9, x: 8, y: 0, r: 8, s: 1.05, o: 1, ease: easeInOutCubic },
+    { p: 1, x: 22, y: -12, r: 16, s: 1.2, o: 1, ease: easeInOutQuart },
   ],
-
 };
 
 const elements = new Map(

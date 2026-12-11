@@ -18,13 +18,17 @@ const jobs = [
   },
   {
     src: 'public/assets/images/culture/red-flower-branch-cutout.webp',
-    out: 'public/assets/print/red-flower-branch-silhouette.webp',
-    silhouette: [226, 0, 18],
+    out: 'public/assets/print/red-flower-branch-duotone.webp',
+    dark: [110, 10, 24],
+    light: [244, 234, 210],
+    levels: 4,
   },
   {
     src: 'public/assets/images/food/roast-pigeons-cutout.webp',
-    out: 'public/assets/print/roast-pigeons-silhouette.webp',
-    silhouette: [12, 32, 180],
+    out: 'public/assets/print/roast-pigeons-duotone.webp',
+    dark: [70, 16, 12],
+    light: [244, 234, 210],
+    levels: 5,
   },
 ]
 
@@ -50,14 +54,6 @@ for (const job of jobs) {
       out[i + 1] = 0
       out[i + 2] = 0
       out[i + 3] = 0
-      continue
-    }
-
-    if (job.silhouette) {
-      out[i] = job.silhouette[0]
-      out[i + 1] = job.silhouette[1]
-      out[i + 2] = job.silhouette[2]
-      out[i + 3] = a
       continue
     }
 

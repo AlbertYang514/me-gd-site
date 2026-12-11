@@ -59,8 +59,8 @@
 |---|---|---|
 | `print/star-ferry-duotone.webp` | 天星小轮 | 钴蓝／米白双色，四级色阶 |
 | `print/shrimp-dumplings-duotone.webp` | 虾饺 | 深红／米白双色，五级色阶 |
-| `print/red-flower-branch-silhouette.webp` | 红色花枝 | 正红剪影 |
-| `print/roast-pigeons-silhouette.webp` | 烧乳鸽 | 钴蓝剪影 |
+| `print/red-flower-branch-duotone.webp` | 红色花枝 | 深红／米白双色，四级色阶 |
+| `print/roast-pigeons-duotone.webp` | 烧乳鸽 | 深褐／米白双色，五级色阶 |
 
 ## 使用约定
 
